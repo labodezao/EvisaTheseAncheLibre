@@ -145,6 +145,17 @@ les met maintenant en amont de la voix : `banc_recherche/soufflet.py`, branché 
 | Accord de trois anches à 1000 Pa demandés | la pression tombe à 930 Pa (neuf anches : 810) | calculé sur valeurs provisoires | idem |
 | Trémolo de 12 Hz demandé | 38 % de la profondeur passe (95 % à 1 Hz) ; poussé-tiré à 12 Hz : reste sous 300 Pa | calculé sur valeurs provisoires | idem |
 
+## Versement du 03/12/2026 (trois anches tenues : 16', 8' et 8'+)
+
+Un instrument, un micro, 34 notes tenues à trois voix. Les partiels impairs du 16' sont les siens seuls : sa hauteur et son mouvement s'y lisent sans les deux autres.
+
+| Résultat | Valeur | Statut | Où |
+|---|---|---|---|
+| Mouvement propre de la hauteur du 16' sur une note tenue | 0,1 à 1,1 ¢ efficaces, médiane 0,43, entre 0,5 et 2 Hz ; deux à cinq fois plus que l'unisson de 8' | mesuré, un instrument | anches couplées |
+| Ses partiels suivent la même trajectoire | reste de phase d'une raie droite aux partiels 1, 3, 5, 7 : 0,07, 0,22, 0,32, 0,36 rad ; trajectoire commune : 0,10 rad au partiel 7 | mesuré, un instrument | anches couplées |
+| Pression commune comme cause de ce mouvement | non retrouvée : le mouvement du 16', avec une sensibilité libre par anche de 8', explique mieux l'unisson que 95 % des témoins (16' d'autres notes) sur 3 notes sur 34 (hasard : 1 à 2) ; contrôle sur synthèse avec lien : retrouvé 31 fois sur 31 | mesuré, un instrument ; réponse supposée proportionnelle et sans retard ; cause à confirmer | soufflet, anches couplées |
+| Niveau de la raie f1 + f2 de deux anches de 8' | 15 dB sous 2·f1 et 2·f2 en médiane, de −22 à +9 dB ; rapportée aux fondamentales, varie de 60 dB d'une note à l'autre, donc pas la distorsion du micro | mesuré, 34 notes, un instrument | complète la ligne « Partiel 2 d'une note à deux voix » du 15/11 |
+
 ## Reste à mesurer (geste à l'atelier)
 
 - Levée au comparateur et effort au doigt sur les six chaînes du Lib RT, à la première pièce.
