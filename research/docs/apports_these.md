@@ -156,6 +156,23 @@ Un instrument, un micro, 34 notes tenues à trois voix. Les partiels impairs du 
 | Pression commune comme cause de ce mouvement | non retrouvée : le mouvement du 16', avec une sensibilité libre par anche de 8', explique mieux l'unisson que 95 % des témoins (16' d'autres notes) sur 3 notes sur 34 (hasard : 1 à 2) ; contrôle sur synthèse avec lien : retrouvé 31 fois sur 31 | mesuré, un instrument ; réponse supposée proportionnelle et sans retard ; cause à confirmer | soufflet, anches couplées |
 | Niveau de la raie f1 + f2 de deux anches de 8' | 15 dB sous 2·f1 et 2·f2 en médiane, de −22 à +9 dB ; rapportée aux fondamentales, varie de 60 dB d'une note à l'autre, donc pas la distorsion du micro | mesuré, 34 notes, un instrument | complète la ligne « Partiel 2 d'une note à deux voix » du 15/11 |
 
+## Versement du 04/12/2026 (battement, saut, unisson : ce que la phase dit)
+
+Deux raies, l'une plus faible que l'autre (rapport r < 1). La phase de la somme est celle de la plus forte, plus
+arg(1 + r e^iθ), qui reste entre −asin r et +asin r. Elle ne s'en écarte donc jamais d'un quart de tour, ni d'un
+demi-tour entre deux instants. Une anche qui change de hauteur de δ Hz prend δ·t tours, sans fin. Le demi-tour
+sépare un battement d'un saut, sans constante réglée. Détail : `docs/BATTEMENT.md` § 18 du dépôt de l'accordeur.
+
+| Résultat | Valeur | Statut | Source |
+|---|---|---|---|
+| Écart de phase dû à une voisine plus faible | jamais plus d'un demi-tour | démontré ; vérifié sur 2 000 tirages de synthèse par cas | audit du 04/12/2026, `demi_tour_synthese.py` |
+| Temps pour voir un saut | 1/(2kδ) : 1,1 s pour 3 ¢ sur la fondamentale d'un Do4, k fois moins sur le rang k | calculé | idem |
+| Changements de hauteur annoncés à tort sur une séance de 80 notes tenues | 138 sans la borne, 7 avec | mesuré (rejeu du 30/11/2026) | idem |
+| Limite | deux anches de même force : la borne ne vaut plus | démontré | idem |
+| Deux anches à la même hauteur | une seule raie ; le son ne les distingue pas d'une anche seule ; écart borné par un battement sur la durée d'écoute (0,37 Hz sur 2,73 s) | calculé | idem |
+| Présence d'un 16' sous un 8' | ses rangs impairs sont à lui seul, ses pairs tombent sur le 8' | calculé ; 16' muet en tiré sur Do6 et Ré6, −80 à −91 dB | mesuré (séance du 30/11/2026) |
+| 8' exactement à l'octave du 16' | caché sous lui | non décidé | aucune mesure |
+
 ## Reste à mesurer (geste à l'atelier)
 
 - Levée au comparateur et effort au doigt sur les six chaînes du Lib RT, à la première pièce.
